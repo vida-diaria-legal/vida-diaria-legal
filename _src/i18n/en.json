@@ -75,7 +75,7 @@
     "Go to Settings > Account > Delete Account.",
     "Confirm the operation."
   ],
-  "delete_app_note": "Deletion is automatic and immediate, and it cannot be undone.",
+  "delete_app_note": "Deletion is processed automatically and permanently within a few minutes, and it cannot be undone.",
   "delete_noapp_title": "Without the App installed",
   "delete_noapp_text": "Send an email to {email} from the address registered to your account, with the subject «Delete account». We'll delete it and confirm by reply.",
   "delete_what_title": "What gets deleted",

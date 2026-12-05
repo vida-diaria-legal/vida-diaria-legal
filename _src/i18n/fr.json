@@ -75,7 +75,7 @@
     "Allez dans Paramètres > Compte > Supprimer le Compte.",
     "Confirmez l'opération."
   ],
-  "delete_app_note": "La suppression est automatique et immédiate, et ne peut pas être annulée.",
+  "delete_app_note": "La suppression est traitée de manière automatique et définitive en quelques minutes, et ne peut pas être annulée.",
   "delete_noapp_title": "Sans l'application installée",
   "delete_noapp_text": "Envoyez un e-mail à {email}, depuis l'adresse enregistrée sur votre compte, avec pour objet « Supprimer le compte ». Nous procédons à la suppression et vous la confirmons par retour d'e-mail.",
   "delete_what_title": "Ce qui est supprimé",

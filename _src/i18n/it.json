@@ -75,7 +75,7 @@
     "Vai in Impostazioni > Account > Elimina Account.",
     "Conferma l'operazione."
   ],
-  "delete_app_note": "L'eliminazione è automatica e immediata, e non può essere annullata.",
+  "delete_app_note": "L'eliminazione viene elaborata in modo automatico e definitivo entro pochi minuti, e non può essere annullata.",
   "delete_noapp_title": "Senza l'App installata",
   "delete_noapp_text": "Invia un'e-mail a {email}, dall'indirizzo registrato nel tuo account, con oggetto «Elimina account». Procediamo con l'eliminazione e te lo confermiamo con una risposta.",
   "delete_what_title": "Cosa viene eliminato",

@@ -75,7 +75,7 @@
     "Vá em Configurações > Conta > Excluir Conta.",
     "Confirme a operação."
   ],
-  "delete_app_note": "A exclusão é automática e imediata, e não pode ser desfeita.",
+  "delete_app_note": "A exclusão é feita de forma automática e definitiva em poucos minutos, e não pode ser desfeita.",
   "delete_noapp_title": "Sem o aplicativo instalado",
   "delete_noapp_text": "Envie um e-mail para {email}, a partir do endereço cadastrado na sua conta, com o assunto «Excluir conta». Fazemos a exclusão e confirmamos por resposta.",
   "delete_what_title": "O que é excluído",

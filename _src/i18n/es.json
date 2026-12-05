@@ -75,7 +75,7 @@
     "Ve a Configuración > Cuenta > Eliminar Cuenta.",
     "Confirma la operación."
   ],
-  "delete_app_note": "La eliminación es automática e inmediata, y no se puede deshacer.",
+  "delete_app_note": "La eliminación se procesa de forma automática y definitiva en pocos minutos, y no se puede deshacer.",
   "delete_noapp_title": "Sin la aplicación instalada",
   "delete_noapp_text": "Envía un correo electrónico a {email}, desde la dirección registrada en tu cuenta, con el asunto «Eliminar cuenta». Eliminamos la cuenta y te lo confirmamos respondiendo a tu correo.",
   "delete_what_title": "Qué se elimina",

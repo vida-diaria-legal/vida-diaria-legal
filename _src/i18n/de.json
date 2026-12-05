@@ -75,7 +75,7 @@
     "Gehen Sie zu Einstellungen > Konto > Konto löschen.",
     "Bestätigen Sie den Vorgang."
   ],
-  "delete_app_note": "Die Löschung erfolgt automatisch und sofort und kann nicht rückgängig gemacht werden.",
+  "delete_app_note": "Die Löschung erfolgt automatisch und endgültig innerhalb weniger Minuten und kann nicht rückgängig gemacht werden.",
   "delete_noapp_title": "Ohne installierte App",
   "delete_noapp_text": "Senden Sie von der in Ihrem Konto registrierten Adresse eine E-Mail an {email} mit dem Betreff „Konto löschen“. Wir löschen das Konto und bestätigen es Ihnen per Antwort.",
   "delete_what_title": "Was gelöscht wird",
