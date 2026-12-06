@@ -165,5 +165,8 @@
         "p2": "Tap ‘New Prescription’ and add each medication with its dosage and times, turning on the alerts. From then on, the reminders arrive on their own, and the ‘Today's Prescription’ screen shows what to take at each time of day."
       }
     }
-  }
+  },
+  "palettes_title": "Your colors",
+  "palettes_text": "Choose from three color palettes — Classic, Sand and Lavender — in Settings → Colors. The change is instant.",
+  "palettes_alt": "The Vida Diária home screen in the three color palettes: Classic, Sand and Lavender"
 }

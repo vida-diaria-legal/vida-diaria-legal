@@ -165,5 +165,8 @@
         "p2": "Toque em ‘Nova Prescrição’ e cadastre cada medicamento com a dosagem e os horários, ativando os alertas. A partir daí, os lembretes chegam sozinhos, e a tela ‘Prescrição de Hoje’ mostra o que tomar em cada horário do dia."
       }
     }
-  }
+  },
+  "palettes_title": "Do seu jeito",
+  "palettes_text": "Escolha entre três paletas de cores — Clássico, Areia e Lavanda — em Configurações → Cores. A troca é na hora.",
+  "palettes_alt": "A tela inicial do Vida Diária nas três paletas de cores: Clássico, Areia e Lavanda"
 }

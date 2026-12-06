@@ -165,5 +165,8 @@
         "p2": "Tippen Sie auf „Neue Verordnung“ und erfassen Sie jedes Medikament mit Dosierung und Uhrzeiten, mit aktivierten Erinnerungen. Ab dann kommen die Erinnerungen von selbst, und der Bildschirm „Heutige Verordnung“ zeigt, was Sie zu welcher Uhrzeit nehmen sollen."
       }
     }
-  }
+  },
+  "palettes_title": "Ihre Farben",
+  "palettes_text": "Wählen Sie zwischen drei Farbpaletten – Klassisch, Sand und Lavendel – unter Einstellungen → Farben. Der Wechsel erfolgt sofort.",
+  "palettes_alt": "Der Startbildschirm von Vida Diária in den drei Farbpaletten: Klassisch, Sand und Lavendel"
 }

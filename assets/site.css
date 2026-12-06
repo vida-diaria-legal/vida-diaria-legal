@@ -499,3 +499,9 @@ section h2 { font-size: 26px; margin: 0 0 8px; }
 @media (prefers-reduced-motion: reduce) {
   * { scroll-behavior: auto !important; }
 }
+
+/* Tres paletas da app (06/12/2026): mostra-se a funcionalidade, o site fica nas cores da marca. */
+.palettes { padding: 40px 0 8px; text-align: center; }
+.palettes h2 { margin-bottom: 8px; }
+.palettes .lead { max-width: 640px; margin: 0 auto 20px; }
+.palettes img { display: block; width: 100%; max-width: 860px; height: auto; margin: 0 auto; }

@@ -165,5 +165,8 @@
         "p2": "Toca ‘Nueva Prescripción’ y registra cada medicamento con la dosis y los horarios, activando las alertas. A partir de ahí, los recordatorios llegan solos, y la pantalla ‘Prescripción de Hoy’ muestra qué tomar en cada horario del día."
       }
     }
-  }
+  },
+  "palettes_title": "A tu manera",
+  "palettes_text": "Elige entre tres paletas de colores —Clásico, Arena y Lavanda— en Configuración → Colores. El cambio es inmediato.",
+  "palettes_alt": "La pantalla de inicio de Vida Diária en las tres paletas de colores: Clásico, Arena y Lavanda"
 }

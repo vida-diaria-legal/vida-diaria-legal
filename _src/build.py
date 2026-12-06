@@ -474,6 +474,10 @@ def account_page():
 """
 
 
+# Imagem das tres paletas da app (tela inicial em Classico, Areia e Lavanda), uma por idioma.
+# Gerada fora daqui; mudar o tamanho da imagem obriga a mudar estes dois numeros.
+PALETTES_IMG_W, PALETTES_IMG_H = 1500, 993
+
 def home_body(lang, s, app):
     video = welcome_video_id(lang)
     video_html = ''
@@ -514,6 +518,11 @@ def home_body(lang, s, app):
 </section>
 {video_html}
 </div>
+<section class="palettes">
+  <h2>{esc(s['palettes_title'])}</h2>
+  <p class="lead">{esc(s['palettes_text'])}</p>
+  <img src="/assets/paletas-{lang}.webp" alt="{esc(s['palettes_alt'])}" width="{PALETTES_IMG_W}" height="{PALETTES_IMG_H}" loading="lazy" decoding="async" />
+</section>
 <section class="features">
   <ul>{features}</ul>
 </section>"""

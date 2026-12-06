@@ -165,5 +165,8 @@
         "p2": "Touchez « Nouvelle prescription » et enregistrez chaque médicament avec son dosage et ses horaires, en activant les alertes. Dès lors, les rappels arrivent tout seuls, et l'écran « Prescription du jour » indique ce qu'il faut prendre à chaque moment de la journée."
       }
     }
-  }
+  },
+  "palettes_title": "À votre goût",
+  "palettes_text": "Choisissez parmi trois palettes de couleurs — Classique, Sable et Lavande — dans Paramètres → Couleurs. Le changement est immédiat.",
+  "palettes_alt": "L’écran d’accueil de Vida Diária dans les trois palettes de couleurs : Classique, Sable et Lavande"
 }

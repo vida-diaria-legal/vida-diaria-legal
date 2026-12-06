@@ -165,5 +165,8 @@
         "p2": "Tocca ‘Nuova Prescrizione’ e registra ogni farmaco con il dosaggio e gli orari, attivando gli avvisi. Da lì in poi, i promemoria arrivano da soli, e la schermata ‘Prescrizione di Oggi’ mostra cosa prendere in ogni momento della giornata."
       }
     }
-  }
+  },
+  "palettes_title": "A modo tuo",
+  "palettes_text": "Scegli tra tre tavolozze di colori — Classico, Sabbia e Lavanda — in Impostazioni → Colori. Il cambio è immediato.",
+  "palettes_alt": "La schermata iniziale di Vida Diária nelle tre tavolozze di colori: Classico, Sabbia e Lavanda"
 }
