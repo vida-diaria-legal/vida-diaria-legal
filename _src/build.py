@@ -719,6 +719,9 @@ def root_redirect(langs):
 <meta name="twitter:title" content="Vida Diária" />
 <meta name="twitter:description" content="{esc(pt['meta_description'])}" />
 <meta name="twitter:image" content="{DOMAIN}/assets/og-image.png" />
+<!-- Verificação do site no Pinterest (conta vidadiariaapp, 13/12/2026). Não apagar:
+     sem ela o Pinterest deixa de dar o site como nosso. -->
+<meta name="p:domain_verify" content="8d2e76f881f98d8e93f92ac55b60a4b4"/>
 <script>
   // Abre o site no idioma do navegador de quem visita; português se não houver versão.
   (function () {{
