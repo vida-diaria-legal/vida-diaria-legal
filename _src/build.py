@@ -599,12 +599,15 @@ def gallery_html(lang, s, app, key):
     path = SITE / '_src' / 'galeria.json'
     if not path.exists():
         return ''
-    data = load_json(path).get(key)
+    # Cada idioma usa as suas imagens se as tiver (hoje pt e en); os outros usam as portuguesas.
+    todas = load_json(path)
+    img_lang = lang if lang in todas else 'pt'
+    data = todas[img_lang].get(key)
     if not data or not (data['telas'] or data['relatorios']):
         return ''
     labels = s['module_labels']
     module = app['modules'][key]
-    base = f'/assets/galeria/{MODULE_SLUGS[key]}/'
+    base = f'/assets/galeria/{"" if img_lang == "pt" else img_lang + "/"}{MODULE_SLUGS[key]}/'
     items, blocks = [], []
     for kind, title, word in (('telas', labels['gallery_screens'], labels['gallery_screen']),
                               ('relatorios', labels['gallery_reports'], labels['gallery_report'])):

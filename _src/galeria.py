@@ -2,16 +2,19 @@
 #
 # Lê o material de "Desktop\Vida Diário - Arquivos - Oficial\Site - Telas e Relatorios"
 # (fora do git, de propósito: é a fonte, em tamanho grande) e grava no site:
-#   assets/galeria/<slug>/tela-N.webp      a tela inteira, a 720 px de largura
-#   assets/galeria/<slug>/tela-N-m.webp    a miniatura (o topo da tela)
-#   assets/galeria/<slug>/rel-N.webp       a 1.ª página do relatório
-#   assets/galeria/<slug>/rel-N-m.webp     a miniatura dela
-#   assets/galeria/<slug>/rel-N.pdf        o relatório completo
+#   assets/galeria/<slug>/...              em português (servem os idiomas sem imagens próprias)
+#   assets/galeria/<idioma>/<slug>/...     num idioma com imagens próprias (hoje só o inglês)
+# Em cada pasta:
+#   tela-N.webp      a tela inteira, a 720 px de largura
+#   tela-N-m.webp    a miniatura (o topo da tela)
+#   rel-N.webp       a 1.ª página do relatório
+#   rel-N-m.webp     a miniatura dela
+#   rel-N.pdf        o relatório completo
 # e escreve _src/galeria.json, que o build.py lê para desenhar a galeria.
 #
-# As telas e os relatórios estão em PORTUGUÊS e servem os seis idiomas do site (decisão
-# de 14/12/2026); cada página diz isso numa nota. Os dados são todos fictícios (conta de
-# capturas). Uso: python _src/galeria.py   (depois: python _src/build.py)
+# Em português desde 14/12/2026 e em inglês desde o mesmo dia (conta capturas-en); os idiomas
+# sem imagens próprias usam as portuguesas e dizem-no numa nota. Os dados são todos fictícios
+# (contas de capturas). Idioma novo = pastas "Telas - X" e "Relatorios - X" e uma linha em FONTES. Uso: python _src/galeria.py   (depois: python _src/build.py)
 import json, re, shutil
 from pathlib import Path
 from PIL import Image
@@ -19,7 +22,8 @@ import pymupdf
 
 SITE = Path(__file__).resolve().parent.parent
 FONTE = Path.home() / 'Desktop' / 'Vida Diário - Arquivos - Oficial' / 'Site - Telas e Relatorios'
-TELAS, RELS = FONTE / 'Telas - Portugues', FONTE / 'Relatorios - Portugues'
+FONTES = {'pt': ('Telas - Portugues', 'Relatorios - Portugues'),
+          'en': ('Telas - Ingles', 'Relatorios - Ingles')}
 
 # Que ficheiros vão para que módulo (pelo número no início do nome).
 TELAS_POR_MODULO = {
@@ -66,11 +70,9 @@ def miniatura(img, larg, alt):
     return img.crop((0, 0, larg, min(alt, img.height)))
 
 
-def main():
-    telas, rels = por_numero(TELAS, 'png'), por_numero(RELS, 'pdf')
-    destino = SITE / 'assets' / 'galeria'
-    if destino.exists():
-        shutil.rmtree(destino)
+def gerar(lang, destino):
+    telas = por_numero(FONTE / FONTES[lang][0], 'png')
+    rels = por_numero(FONTE / FONTES[lang][1], 'pdf')
     manifesto = {}
     for chave, slug in SLUGS.items():
         pasta = destino / slug
@@ -97,11 +99,19 @@ def main():
                                         'pdf': f'rel-{i}.pdf', 'pages': doc.page_count,
                                         'w': grande.width, 'h': grande.height})
         manifesto[chave] = itens
-        print(slug, len(itens['telas']), 'telas,', len(itens['relatorios']), 'relatórios')
+        print(lang, slug, len(itens['telas']), 'telas,', len(itens['relatorios']), 'relatórios')
+    return manifesto
+
+
+def main():
+    destino = SITE / 'assets' / 'galeria'
+    if destino.exists():
+        shutil.rmtree(destino)
+    # O português fica na raiz da pasta (os endereços de 14/12 não mudam); os outros em <idioma>/.
+    manifesto = {lang: gerar(lang, destino if lang == 'pt' else destino / lang) for lang in FONTES}
     (SITE / '_src' / 'galeria.json').write_text(json.dumps(manifesto, ensure_ascii=False, indent=1), encoding='utf-8')
     total = sum(f.stat().st_size for f in destino.rglob('*'))
     print(f'total {total / 1e6:.1f} MB')
-
 
 if __name__ == '__main__':
     main()
