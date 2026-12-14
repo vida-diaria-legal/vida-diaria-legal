@@ -32,7 +32,7 @@
 <meta name="twitter:description" content="Vida Diária: app gratuita di organizzazione personale — salute, finanze, agenda, documenti, scuola, veicolo e spesa, tutto in un unico posto." />
 <meta name="twitter:image" content="https://vidadiariaapp.com/assets/og-image.png" />
 <link rel="alternate" hreflang="de" href="https://vidadiariaapp.com/de/modules/entertainment/" /><link rel="alternate" hreflang="en" href="https://vidadiariaapp.com/en/modules/entertainment/" /><link rel="alternate" hreflang="es" href="https://vidadiariaapp.com/es/modules/entertainment/" /><link rel="alternate" hreflang="fr" href="https://vidadiariaapp.com/fr/modules/entertainment/" /><link rel="alternate" hreflang="it" href="https://vidadiariaapp.com/it/modules/entertainment/" /><link rel="alternate" hreflang="pt" href="https://vidadiariaapp.com/pt/modules/entertainment/" /><link rel="alternate" hreflang="x-default" href="https://vidadiariaapp.com/" />
-<link rel="stylesheet" href="/assets/site.css?v=91b18e970a" />
+<link rel="stylesheet" href="/assets/site.css?v=3baed31f6a" />
 <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
 </head>
 <body class="page-module">
@@ -96,6 +96,48 @@
   </div>
   <script src="/assets/player.js?v=ef0e031e28" defer></script></aside>
   </div>
+  
+<section class="gallery" id="galeria">
+  <h3>Schermate dell’app</h3><ul class="gallery-strip"><li><button type="button" class="gallery-thumb" data-i="0"><img src="/assets/galeria/entertainment/tela-1-m.webp" alt="Schermata 1 — Intrattenimento" loading="lazy" decoding="async" /></button></li></ul><h3>Report in PDF</h3><ul class="gallery-strip"><li><button type="button" class="gallery-thumb is-report" data-i="1"><img src="/assets/galeria/entertainment/rel-1-m.webp" alt="Report 1 — Intrattenimento" loading="lazy" decoding="async" /><span class="gallery-pages">1 pag.</span></button></li></ul>
+  <p class="gallery-note">Immagini con dati di fantasia, in portoghese. L’app si apre nella lingua del tuo telefono.</p>
+  <dialog class="gallery-dialog" aria-label="Intrattenimento">
+    <div class="gallery-bar">
+      <button type="button" class="gallery-prev" aria-label="Precedente"><ion-icon name="chevron-back" aria-hidden="true"></ion-icon></button>
+      <span class="gallery-count"></span>
+      <button type="button" class="gallery-next" aria-label="Successiva"><ion-icon name="chevron-forward" aria-hidden="true"></ion-icon></button>
+      <button type="button" class="gallery-close" aria-label="Chiudi"><ion-icon name="close" aria-hidden="true"></ion-icon></button>
+    </div>
+    <div class="gallery-view"><img alt="" /></div>
+    <a class="gallery-pdf" href="#" target="_blank" rel="noopener">Apri il PDF completo</a>
+  </dialog>
+  <script>
+    (function () {
+      var items = [{"src": "/assets/galeria/entertainment/tela-1.webp", "alt": "Schermata 1 — Intrattenimento", "pdf": ""}, {"src": "/assets/galeria/entertainment/rel-1.webp", "alt": "Report 1 — Intrattenimento", "pdf": "/assets/galeria/entertainment/rel-1.pdf"}];
+      var dlg = document.querySelector('.gallery-dialog'), img = dlg.querySelector('.gallery-view img');
+      var view = dlg.querySelector('.gallery-view'), pdf = dlg.querySelector('.gallery-pdf');
+      var count = dlg.querySelector('.gallery-count'), cur = 0;
+      function show(i) {
+        cur = (i + items.length) % items.length;
+        var it = items[cur];
+        img.src = it.src; img.alt = it.alt; view.scrollTop = 0;
+        count.textContent = it.alt + '  (' + (cur + 1) + '/' + items.length + ')';
+        pdf.hidden = !it.pdf; if (it.pdf) pdf.href = it.pdf;
+      }
+      document.querySelectorAll('.gallery-thumb').forEach(function (b) {
+        b.addEventListener('click', function () { show(+b.dataset.i); dlg.showModal(); });
+      });
+      dlg.querySelector('.gallery-prev').addEventListener('click', function () { show(cur - 1); });
+      dlg.querySelector('.gallery-next').addEventListener('click', function () { show(cur + 1); });
+      dlg.querySelector('.gallery-close').addEventListener('click', function () { dlg.close(); });
+      dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+      document.addEventListener('keydown', function (e) {
+        if (!dlg.open) return;
+        if (e.key === 'ArrowLeft') show(cur - 1);
+        if (e.key === 'ArrowRight') show(cur + 1);
+      });
+    })();
+  </script>
+</section>
   <nav class="module-pager">
     <a href="/it/modules/schedule/">← Precedente<strong>Agenda /<wbr> Documenti</strong></a>
     <a class="next" href="/it/modules/school/">Successivo →<strong>Dati Scolastici</strong></a>

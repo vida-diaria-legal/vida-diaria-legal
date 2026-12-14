@@ -580,6 +580,80 @@ def submodules_html(lang, s, app, key):
       </script>"""
 
 
+def gallery_html(lang, s, app, key):
+    """Telas e relatórios do módulo (ver _src/galeria.py). Tocar numa miniatura abre a
+    imagem grande numa janela, com setas para a anterior e a seguinte; num relatório a
+    janela tem também o botão para abrir o PDF completo."""
+    path = SITE / '_src' / 'galeria.json'
+    if not path.exists():
+        return ''
+    data = load_json(path).get(key)
+    if not data or not (data['telas'] or data['relatorios']):
+        return ''
+    labels = s['module_labels']
+    module = app['modules'][key]
+    base = f'/assets/galeria/{MODULE_SLUGS[key]}/'
+    items, blocks = [], []
+    for kind, title, word in (('telas', labels['gallery_screens'], labels['gallery_screen']),
+                              ('relatorios', labels['gallery_reports'], labels['gallery_report'])):
+        if not data[kind]:
+            continue
+        thumbs = []
+        for n, it in enumerate(data[kind], 1):
+            idx = len(items)
+            alt = f'{word} {n} — {module}'
+            pdf = base + it['pdf'] if 'pdf' in it else ''
+            items.append({'src': base + it['img'], 'alt': alt, 'pdf': pdf})
+            extra = f'<span class="gallery-pages">{it["pages"]} {esc(labels["gallery_pages"])}</span>' if pdf else ''
+            thumbs.append(
+                f'<li><button type="button" class="gallery-thumb{" is-report" if pdf else ""}" data-i="{idx}">'
+                f'<img src="{base + it["mini"]}" alt="{esc(alt)}" loading="lazy" decoding="async" />{extra}</button></li>'
+            )
+        blocks.append(f'<h3>{esc(title)}</h3><ul class="gallery-strip">{"".join(thumbs)}</ul>')
+    return f"""
+<section class="gallery" id="galeria">
+  {''.join(blocks)}
+  <p class="gallery-note">{esc(labels['gallery_note'])}</p>
+  <dialog class="gallery-dialog" aria-label="{esc(module)}">
+    <div class="gallery-bar">
+      <button type="button" class="gallery-prev" aria-label="{esc(labels['gallery_prev'])}"><ion-icon name="chevron-back" aria-hidden="true"></ion-icon></button>
+      <span class="gallery-count"></span>
+      <button type="button" class="gallery-next" aria-label="{esc(labels['gallery_next'])}"><ion-icon name="chevron-forward" aria-hidden="true"></ion-icon></button>
+      <button type="button" class="gallery-close" aria-label="{esc(labels['close'])}"><ion-icon name="close" aria-hidden="true"></ion-icon></button>
+    </div>
+    <div class="gallery-view"><img alt="" /></div>
+    <a class="gallery-pdf" href="#" target="_blank" rel="noopener">{esc(labels['gallery_open_pdf'])}</a>
+  </dialog>
+  <script>
+    (function () {{
+      var items = {json.dumps(items, ensure_ascii=False)};
+      var dlg = document.querySelector('.gallery-dialog'), img = dlg.querySelector('.gallery-view img');
+      var view = dlg.querySelector('.gallery-view'), pdf = dlg.querySelector('.gallery-pdf');
+      var count = dlg.querySelector('.gallery-count'), cur = 0;
+      function show(i) {{
+        cur = (i + items.length) % items.length;
+        var it = items[cur];
+        img.src = it.src; img.alt = it.alt; view.scrollTop = 0;
+        count.textContent = it.alt + '  (' + (cur + 1) + '/' + items.length + ')';
+        pdf.hidden = !it.pdf; if (it.pdf) pdf.href = it.pdf;
+      }}
+      document.querySelectorAll('.gallery-thumb').forEach(function (b) {{
+        b.addEventListener('click', function () {{ show(+b.dataset.i); dlg.showModal(); }});
+      }});
+      dlg.querySelector('.gallery-prev').addEventListener('click', function () {{ show(cur - 1); }});
+      dlg.querySelector('.gallery-next').addEventListener('click', function () {{ show(cur + 1); }});
+      dlg.querySelector('.gallery-close').addEventListener('click', function () {{ dlg.close(); }});
+      dlg.addEventListener('click', function (e) {{ if (e.target === dlg) dlg.close(); }});
+      document.addEventListener('keydown', function (e) {{
+        if (!dlg.open) return;
+        if (e.key === 'ArrowLeft') show(cur - 1);
+        if (e.key === 'ArrowRight') show(cur + 1);
+      }});
+    }})();
+  </script>
+</section>"""
+
+
 def module_body(lang, s, app, key):
     labels = s['module_labels']
     texts = s['module_pages'][key]
@@ -607,6 +681,7 @@ def module_body(lang, s, app, key):
     </div>
     {aside}
   </div>
+  {gallery_html(lang, s, app, key)}
   <nav class="module-pager">
     <a href="/{lang}/modules/{MODULE_SLUGS[prev_key]}/">← {esc(labels['prev'])}<strong>{name_html(app['modules'][prev_key])}</strong></a>
     <a class="next" href="/{lang}/modules/{MODULE_SLUGS[next_key]}/">{esc(labels['next'])} →<strong>{name_html(app['modules'][next_key])}</strong></a>

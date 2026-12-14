@@ -94,7 +94,16 @@
     "more": "Scopri di più",
     "submodules": "Scopri ogni schermata",
     "submodules_hint": "Tocca una schermata per vedere cosa fa e da dove cominciare.",
-    "close": "Chiudi"
+    "close": "Chiudi",
+    "gallery_screens": "Schermate dell’app",
+    "gallery_reports": "Report in PDF",
+    "gallery_note": "Immagini con dati di fantasia, in portoghese. L’app si apre nella lingua del tuo telefono.",
+    "gallery_open_pdf": "Apri il PDF completo",
+    "gallery_screen": "Schermata",
+    "gallery_report": "Report",
+    "gallery_prev": "Precedente",
+    "gallery_next": "Successiva",
+    "gallery_pages": "pag."
   },
   "module_pages": {
     "meuDia": {

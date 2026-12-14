@@ -32,7 +32,7 @@
 <meta name="twitter:description" content="Vida Diária: a free personal organization app — health, finances, schedule, documents, school, vehicle, and shopping, all in one place." />
 <meta name="twitter:image" content="https://vidadiariaapp.com/assets/og-image.png" />
 <link rel="alternate" hreflang="de" href="https://vidadiariaapp.com/de/modules/vehicle/" /><link rel="alternate" hreflang="en" href="https://vidadiariaapp.com/en/modules/vehicle/" /><link rel="alternate" hreflang="es" href="https://vidadiariaapp.com/es/modules/vehicle/" /><link rel="alternate" hreflang="fr" href="https://vidadiariaapp.com/fr/modules/vehicle/" /><link rel="alternate" hreflang="it" href="https://vidadiariaapp.com/it/modules/vehicle/" /><link rel="alternate" hreflang="pt" href="https://vidadiariaapp.com/pt/modules/vehicle/" /><link rel="alternate" hreflang="x-default" href="https://vidadiariaapp.com/" />
-<link rel="stylesheet" href="/assets/site.css?v=91b18e970a" />
+<link rel="stylesheet" href="/assets/site.css?v=3baed31f6a" />
 <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
 </head>
 <body class="page-module">
@@ -96,6 +96,48 @@
   </div>
   <script src="/assets/player.js?v=ef0e031e28" defer></script></aside>
   </div>
+  
+<section class="gallery" id="galeria">
+  <h3>App screens</h3><ul class="gallery-strip"><li><button type="button" class="gallery-thumb" data-i="0"><img src="/assets/galeria/vehicle/tela-1-m.webp" alt="Screen 1 — Personal Vehicle" loading="lazy" decoding="async" /></button></li><li><button type="button" class="gallery-thumb" data-i="1"><img src="/assets/galeria/vehicle/tela-2-m.webp" alt="Screen 2 — Personal Vehicle" loading="lazy" decoding="async" /></button></li><li><button type="button" class="gallery-thumb" data-i="2"><img src="/assets/galeria/vehicle/tela-3-m.webp" alt="Screen 3 — Personal Vehicle" loading="lazy" decoding="async" /></button></li></ul><h3>PDF reports</h3><ul class="gallery-strip"><li><button type="button" class="gallery-thumb is-report" data-i="3"><img src="/assets/galeria/vehicle/rel-1-m.webp" alt="Report 1 — Personal Vehicle" loading="lazy" decoding="async" /><span class="gallery-pages">1 p.</span></button></li></ul>
+  <p class="gallery-note">Images use made-up data and are shown in Portuguese. The app opens in your phone’s language.</p>
+  <dialog class="gallery-dialog" aria-label="Personal Vehicle">
+    <div class="gallery-bar">
+      <button type="button" class="gallery-prev" aria-label="Previous"><ion-icon name="chevron-back" aria-hidden="true"></ion-icon></button>
+      <span class="gallery-count"></span>
+      <button type="button" class="gallery-next" aria-label="Next"><ion-icon name="chevron-forward" aria-hidden="true"></ion-icon></button>
+      <button type="button" class="gallery-close" aria-label="Close"><ion-icon name="close" aria-hidden="true"></ion-icon></button>
+    </div>
+    <div class="gallery-view"><img alt="" /></div>
+    <a class="gallery-pdf" href="#" target="_blank" rel="noopener">Open the full PDF</a>
+  </dialog>
+  <script>
+    (function () {
+      var items = [{"src": "/assets/galeria/vehicle/tela-1.webp", "alt": "Screen 1 — Personal Vehicle", "pdf": ""}, {"src": "/assets/galeria/vehicle/tela-2.webp", "alt": "Screen 2 — Personal Vehicle", "pdf": ""}, {"src": "/assets/galeria/vehicle/tela-3.webp", "alt": "Screen 3 — Personal Vehicle", "pdf": ""}, {"src": "/assets/galeria/vehicle/rel-1.webp", "alt": "Report 1 — Personal Vehicle", "pdf": "/assets/galeria/vehicle/rel-1.pdf"}];
+      var dlg = document.querySelector('.gallery-dialog'), img = dlg.querySelector('.gallery-view img');
+      var view = dlg.querySelector('.gallery-view'), pdf = dlg.querySelector('.gallery-pdf');
+      var count = dlg.querySelector('.gallery-count'), cur = 0;
+      function show(i) {
+        cur = (i + items.length) % items.length;
+        var it = items[cur];
+        img.src = it.src; img.alt = it.alt; view.scrollTop = 0;
+        count.textContent = it.alt + '  (' + (cur + 1) + '/' + items.length + ')';
+        pdf.hidden = !it.pdf; if (it.pdf) pdf.href = it.pdf;
+      }
+      document.querySelectorAll('.gallery-thumb').forEach(function (b) {
+        b.addEventListener('click', function () { show(+b.dataset.i); dlg.showModal(); });
+      });
+      dlg.querySelector('.gallery-prev').addEventListener('click', function () { show(cur - 1); });
+      dlg.querySelector('.gallery-next').addEventListener('click', function () { show(cur + 1); });
+      dlg.querySelector('.gallery-close').addEventListener('click', function () { dlg.close(); });
+      dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+      document.addEventListener('keydown', function (e) {
+        if (!dlg.open) return;
+        if (e.key === 'ArrowLeft') show(cur - 1);
+        if (e.key === 'ArrowRight') show(cur + 1);
+      });
+    })();
+  </script>
+</section>
   <nav class="module-pager">
     <a href="/en/modules/school/">← Previous<strong>School Data</strong></a>
     <a class="next" href="/en/modules/my-day/">Next →<strong>My Day - Today</strong></a>

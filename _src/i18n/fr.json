@@ -94,7 +94,16 @@
     "more": "En savoir plus",
     "submodules": "Découvrez chaque écran",
     "submodules_hint": "Touchez un écran pour voir à quoi il sert et par où commencer.",
-    "close": "Fermer"
+    "close": "Fermer",
+    "gallery_screens": "Écrans de l’application",
+    "gallery_reports": "Rapports PDF",
+    "gallery_note": "Images avec des données fictives, en portugais. L’application s’ouvre dans la langue de votre téléphone.",
+    "gallery_open_pdf": "Ouvrir le PDF complet",
+    "gallery_screen": "Écran",
+    "gallery_report": "Rapport",
+    "gallery_prev": "Précédent",
+    "gallery_next": "Suivant",
+    "gallery_pages": "p."
   },
   "module_pages": {
     "meuDia": {

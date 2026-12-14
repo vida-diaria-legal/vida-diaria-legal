@@ -94,7 +94,16 @@
     "more": "Mehr erfahren",
     "submodules": "Die einzelnen Bildschirme",
     "submodules_hint": "Tippen Sie auf einen Bildschirm, um zu sehen, was er kann und wie Sie anfangen.",
-    "close": "Schließen"
+    "close": "Schließen",
+    "gallery_screens": "Bildschirme der App",
+    "gallery_reports": "PDF-Berichte",
+    "gallery_note": "Bilder mit erfundenen Daten, auf Portugiesisch. Die App öffnet sich in der Sprache Ihres Handys.",
+    "gallery_open_pdf": "Ganzes PDF öffnen",
+    "gallery_screen": "Bildschirm",
+    "gallery_report": "Bericht",
+    "gallery_prev": "Zurück",
+    "gallery_next": "Weiter",
+    "gallery_pages": "S."
   },
   "module_pages": {
     "meuDia": {

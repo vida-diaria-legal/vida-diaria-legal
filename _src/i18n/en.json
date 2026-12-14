@@ -94,7 +94,16 @@
     "more": "Learn more",
     "submodules": "Explore each screen",
     "submodules_hint": "Tap a screen to see what it does and where to start.",
-    "close": "Close"
+    "close": "Close",
+    "gallery_screens": "App screens",
+    "gallery_reports": "PDF reports",
+    "gallery_note": "Images use made-up data and are shown in Portuguese. The app opens in your phone’s language.",
+    "gallery_open_pdf": "Open the full PDF",
+    "gallery_screen": "Screen",
+    "gallery_report": "Report",
+    "gallery_prev": "Previous",
+    "gallery_next": "Next",
+    "gallery_pages": "p."
   },
   "module_pages": {
     "meuDia": {

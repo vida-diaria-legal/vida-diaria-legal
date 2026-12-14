@@ -94,7 +94,16 @@
     "more": "Saiba mais",
     "submodules": "Conheça cada tela",
     "submodules_hint": "Toque numa tela para ver o que ela faz e por onde começar.",
-    "close": "Fechar"
+    "close": "Fechar",
+    "gallery_screens": "Telas do app",
+    "gallery_reports": "Relatórios em PDF",
+    "gallery_note": "Imagens com dados fictícios. O app abre no idioma do seu celular.",
+    "gallery_open_pdf": "Abrir o PDF completo",
+    "gallery_screen": "Tela",
+    "gallery_report": "Relatório",
+    "gallery_prev": "Anterior",
+    "gallery_next": "Próxima",
+    "gallery_pages": "pág."
   },
   "module_pages": {
     "meuDia": {

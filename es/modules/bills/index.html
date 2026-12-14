@@ -32,7 +32,7 @@
 <meta name="twitter:description" content="Vida Diária: aplicación gratuita de organización personal — salud, finanzas, agenda, documentos, escuela, vehículo y compras, todo en un solo lugar." />
 <meta name="twitter:image" content="https://vidadiariaapp.com/assets/og-image.png" />
 <link rel="alternate" hreflang="de" href="https://vidadiariaapp.com/de/modules/bills/" /><link rel="alternate" hreflang="en" href="https://vidadiariaapp.com/en/modules/bills/" /><link rel="alternate" hreflang="es" href="https://vidadiariaapp.com/es/modules/bills/" /><link rel="alternate" hreflang="fr" href="https://vidadiariaapp.com/fr/modules/bills/" /><link rel="alternate" hreflang="it" href="https://vidadiariaapp.com/it/modules/bills/" /><link rel="alternate" hreflang="pt" href="https://vidadiariaapp.com/pt/modules/bills/" /><link rel="alternate" hreflang="x-default" href="https://vidadiariaapp.com/" />
-<link rel="stylesheet" href="/assets/site.css?v=91b18e970a" />
+<link rel="stylesheet" href="/assets/site.css?v=3baed31f6a" />
 <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
 </head>
 <body class="page-module">
@@ -96,6 +96,48 @@
   </div>
   <script src="/assets/player.js?v=ef0e031e28" defer></script></aside>
   </div>
+  
+<section class="gallery" id="galeria">
+  <h3>Pantallas de la app</h3><ul class="gallery-strip"><li><button type="button" class="gallery-thumb" data-i="0"><img src="/assets/galeria/bills/tela-1-m.webp" alt="Pantalla 1 — Cuentas por Pagar/Cobrar" loading="lazy" decoding="async" /></button></li><li><button type="button" class="gallery-thumb" data-i="1"><img src="/assets/galeria/bills/tela-2-m.webp" alt="Pantalla 2 — Cuentas por Pagar/Cobrar" loading="lazy" decoding="async" /></button></li></ul><h3>Informes en PDF</h3><ul class="gallery-strip"><li><button type="button" class="gallery-thumb is-report" data-i="2"><img src="/assets/galeria/bills/rel-1-m.webp" alt="Informe 1 — Cuentas por Pagar/Cobrar" loading="lazy" decoding="async" /><span class="gallery-pages">1 pág.</span></button></li></ul>
+  <p class="gallery-note">Imágenes con datos ficticios, en portugués. La app se abre en el idioma de tu móvil.</p>
+  <dialog class="gallery-dialog" aria-label="Cuentas por Pagar/Cobrar">
+    <div class="gallery-bar">
+      <button type="button" class="gallery-prev" aria-label="Anterior"><ion-icon name="chevron-back" aria-hidden="true"></ion-icon></button>
+      <span class="gallery-count"></span>
+      <button type="button" class="gallery-next" aria-label="Siguiente"><ion-icon name="chevron-forward" aria-hidden="true"></ion-icon></button>
+      <button type="button" class="gallery-close" aria-label="Cerrar"><ion-icon name="close" aria-hidden="true"></ion-icon></button>
+    </div>
+    <div class="gallery-view"><img alt="" /></div>
+    <a class="gallery-pdf" href="#" target="_blank" rel="noopener">Abrir el PDF completo</a>
+  </dialog>
+  <script>
+    (function () {
+      var items = [{"src": "/assets/galeria/bills/tela-1.webp", "alt": "Pantalla 1 — Cuentas por Pagar/Cobrar", "pdf": ""}, {"src": "/assets/galeria/bills/tela-2.webp", "alt": "Pantalla 2 — Cuentas por Pagar/Cobrar", "pdf": ""}, {"src": "/assets/galeria/bills/rel-1.webp", "alt": "Informe 1 — Cuentas por Pagar/Cobrar", "pdf": "/assets/galeria/bills/rel-1.pdf"}];
+      var dlg = document.querySelector('.gallery-dialog'), img = dlg.querySelector('.gallery-view img');
+      var view = dlg.querySelector('.gallery-view'), pdf = dlg.querySelector('.gallery-pdf');
+      var count = dlg.querySelector('.gallery-count'), cur = 0;
+      function show(i) {
+        cur = (i + items.length) % items.length;
+        var it = items[cur];
+        img.src = it.src; img.alt = it.alt; view.scrollTop = 0;
+        count.textContent = it.alt + '  (' + (cur + 1) + '/' + items.length + ')';
+        pdf.hidden = !it.pdf; if (it.pdf) pdf.href = it.pdf;
+      }
+      document.querySelectorAll('.gallery-thumb').forEach(function (b) {
+        b.addEventListener('click', function () { show(+b.dataset.i); dlg.showModal(); });
+      });
+      dlg.querySelector('.gallery-prev').addEventListener('click', function () { show(cur - 1); });
+      dlg.querySelector('.gallery-next').addEventListener('click', function () { show(cur + 1); });
+      dlg.querySelector('.gallery-close').addEventListener('click', function () { dlg.close(); });
+      dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+      document.addEventListener('keydown', function (e) {
+        if (!dlg.open) return;
+        if (e.key === 'ArrowLeft') show(cur - 1);
+        if (e.key === 'ArrowRight') show(cur + 1);
+      });
+    })();
+  </script>
+</section>
   <nav class="module-pager">
     <a href="/es/modules/groceries/">← Anterior<strong>Supermercado</strong></a>
     <a class="next" href="/es/modules/schedule/">Siguiente →<strong>Agenda /<wbr> Documentos</strong></a>

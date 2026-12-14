@@ -505,3 +505,45 @@ section h2 { font-size: 26px; margin: 0 0 8px; }
 .palettes h2 { margin-bottom: 8px; }
 .palettes .lead { max-width: 640px; margin: 0 auto 20px; }
 .palettes img { display: block; width: 100%; max-width: 860px; height: auto; margin: 0 auto; }
+
+/* Galeria de cada módulo (telas e relatórios em PDF, ver _src/galeria.py).
+ * Uma fila de miniaturas que rola na horizontal; tocar abre a imagem grande numa janela. */
+.gallery { margin-top: 40px; }
+.gallery h3 { font-size: 18px; margin: 24px 0 10px; color: var(--accent); }
+.gallery-strip {
+  list-style: none; margin: 0; padding: 4px 2px 12px; display: flex; gap: 14px;
+  overflow-x: auto; scroll-snap-type: x proximity; -webkit-overflow-scrolling: touch;
+}
+.gallery-strip li { flex: 0 0 auto; scroll-snap-align: start; }
+.gallery-thumb {
+  position: relative; display: block; padding: 0; border: 1px solid var(--line); border-radius: 14px;
+  overflow: hidden; background: #fff; cursor: zoom-in; width: 150px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08); transition: transform .15s;
+}
+.gallery-thumb:hover { transform: translateY(-2px); }
+.gallery-thumb img { display: block; width: 100%; height: auto; }
+.gallery-thumb.is-report { width: 140px; border-radius: 6px; }
+.gallery-pages {
+  position: absolute; right: 6px; bottom: 6px; background: var(--accent); color: #fff;
+  font-size: 11px; font-weight: 600; padding: 2px 7px; border-radius: 999px;
+}
+.gallery-note { color: var(--muted); font-size: 13px; margin: 6px 0 0; }
+.gallery-dialog {
+  border: 0; padding: 0; border-radius: 16px; background: var(--bg);
+  width: min(560px, 94vw); max-height: 94vh; display: none; flex-direction: column;
+}
+.gallery-dialog[open] { display: flex; }
+.gallery-dialog::backdrop { background: rgba(0, 0, 0, 0.6); }
+.gallery-bar { display: flex; align-items: center; gap: 6px; padding: 8px 10px; background: var(--accent); color: #fff; }
+.gallery-bar button {
+  background: rgba(255, 255, 255, 0.14); color: #fff; border: 0; border-radius: 999px;
+  width: 36px; height: 36px; display: grid; place-items: center; font-size: 20px; cursor: pointer;
+}
+.gallery-count { flex: 1; font-size: 14px; font-weight: 600; text-align: center; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.gallery-view { overflow-y: auto; background: #fff; }
+.gallery-view img { display: block; width: 100%; height: auto; }
+.gallery-pdf {
+  display: block; text-align: center; padding: 12px; background: var(--accent); color: #fff;
+  font-weight: 700; text-decoration: none;
+}
+.gallery-pdf[hidden] { display: none; }
