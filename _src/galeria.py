@@ -3,7 +3,7 @@
 # Lê o material de "Desktop\Vida Diário - Arquivos - Oficial\Site - Telas e Relatorios"
 # (fora do git, de propósito: é a fonte, em tamanho grande) e grava no site:
 #   assets/galeria/<slug>/...              em português (servem os idiomas sem imagens próprias)
-#   assets/galeria/<idioma>/<slug>/...     num idioma com imagens próprias (hoje só o inglês)
+#   assets/galeria/<idioma>/<slug>/...     num idioma com imagens próprias (hoje inglês e espanhol)
 # Em cada pasta:
 #   tela-N.webp      a tela inteira, a 720 px de largura
 #   tela-N-m.webp    a miniatura (o topo da tela)
@@ -12,7 +12,7 @@
 #   rel-N.pdf        o relatório completo
 # e escreve _src/galeria.json, que o build.py lê para desenhar a galeria.
 #
-# Em português desde 14/12/2026 e em inglês desde o mesmo dia (conta capturas-en); os idiomas
+# Em português, inglês e espanhol desde 14/12/2026 (contas capturas-pt, -en e -es); os idiomas
 # sem imagens próprias usam as portuguesas e dizem-no numa nota. Os dados são todos fictícios
 # (contas de capturas). Idioma novo = pastas "Telas - X" e "Relatorios - X" e uma linha em FONTES. Uso: python _src/galeria.py   (depois: python _src/build.py)
 import json, re, shutil
@@ -23,7 +23,8 @@ import pymupdf
 SITE = Path(__file__).resolve().parent.parent
 FONTE = Path.home() / 'Desktop' / 'Vida Diário - Arquivos - Oficial' / 'Site - Telas e Relatorios'
 FONTES = {'pt': ('Telas - Portugues', 'Relatorios - Portugues'),
-          'en': ('Telas - Ingles', 'Relatorios - Ingles')}
+          'en': ('Telas - Ingles', 'Relatorios - Ingles'),
+          'es': ('Telas - Espanhol', 'Relatorios - Espanhol')}
 
 # Que ficheiros vão para que módulo (pelo número no início do nome).
 TELAS_POR_MODULO = {
