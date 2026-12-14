@@ -599,7 +599,7 @@ def gallery_html(lang, s, app, key):
     path = SITE / '_src' / 'galeria.json'
     if not path.exists():
         return ''
-    # Cada idioma usa as suas imagens se as tiver (hoje pt, en e es); os outros usam as portuguesas.
+    # Cada idioma usa as suas imagens se as tiver (hoje pt, en, es e fr); os outros usam as portuguesas.
     todas = load_json(path)
     img_lang = lang if lang in todas else 'pt'
     data = todas[img_lang].get(key)
