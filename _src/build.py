@@ -79,6 +79,17 @@ MODULE_SLUGS = {
 
 esc = lambda s: html.escape(s, quote=True)
 
+# Contador de visitas: Cloudflare Web Analytics (sem cookies, nao segue pessoas). O token e
+# publico por natureza: vai escrito em todas as paginas. Fica so nas paginas do page() - de
+# fora ficam a raiz e o /baixar/ (redirecionam logo) e o /conta/, que recebe os tokens da
+# sessao no fragmento do endereco e nao deve ter scripts de terceiros. O site e servido pelo
+# GitHub e nao passa pela Cloudflare, por isso a "configuracao automatica" do painel nao chega
+# as paginas: e este script que conta. Painel: dash.cloudflare.com -> Web Analytics.
+ANALYTICS = (
+    "<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' "
+    "data-cf-beacon='{\"token\": \"a6ce70a0349145af92b5ebb1c9143d7b\"}'></script><!-- End Cloudflare Web Analytics -->"
+)
+
 
 def asset(path):
     """Endereço de um ficheiro de /assets com marca de versão (resumo do conteúdo).
@@ -259,6 +270,7 @@ def page(lang, s, langs, current, title, body, path_suffix, alt_paths=None):
     <a href="mailto:contato@vidadiariaapp.com">contato@vidadiariaapp.com</a>
   </div>
 </footer>
+{ANALYTICS}
 </body>
 </html>
 """
