@@ -62,7 +62,7 @@
     }
   ],
   "support_in_app_title": "Depuis l'application",
-  "support_in_app_text": "Dans Paramètres > Contact/Assistance, votre message nous parvient avec les informations techniques qui nous aident à résoudre le problème plus vite.",
+  "support_in_app_text": "Dans Paramètres > Contact/assistance, votre message nous parvient avec les informations techniques qui nous aident à résoudre le problème plus vite.",
   "support_password_title": "Mot de passe oublié ?",
   "support_password_text": "Sur l'écran de connexion, touchez « Mot de passe oublié » et saisissez l'e-mail de votre compte. Vous recevrez un code à 6 chiffres pour créer un nouveau mot de passe.",
   "support_delete_title": "Supprimer le compte",
@@ -72,16 +72,16 @@
   "delete_app_title": "Depuis l'application (le plus rapide)",
   "delete_app_steps": [
     "Ouvrez Vida Diária.",
-    "Allez dans Paramètres > Compte > Supprimer le Compte.",
+    "Allez dans Paramètres > Compte > Supprimer le compte.",
     "Confirmez l'opération."
   ],
   "delete_app_note": "La suppression est traitée de manière automatique et définitive en quelques minutes, et ne peut pas être annulée.",
   "delete_noapp_title": "Sans l'application installée",
   "delete_noapp_text": "Envoyez un e-mail à {email}, depuis l'adresse enregistrée sur votre compte, avec pour objet « Supprimer le compte ». Nous procédons à la suppression et vous la confirmons par retour d'e-mail.",
   "delete_what_title": "Ce qui est supprimé",
-  "delete_what_text": "Votre compte et toutes les données que vous avez enregistrées, dans tous les modules. Les copies qui subsisteraient dans les sauvegardes de sécurité sont écrasées ou anonymisées sous 30 jours, comme le décrit la Politique de Confidentialité.",
-  "footer_terms": "Conditions d'Utilisation",
-  "footer_privacy": "Politique de Confidentialité",
+  "delete_what_text": "Votre compte et toutes les données que vous avez enregistrées, dans tous les modules. Les copies qui subsisteraient dans les sauvegardes de sécurité sont écrasées ou anonymisées sous 30 jours, comme le décrit la Politique de confidentialité.",
+  "footer_terms": "Conditions d'utilisation",
+  "footer_privacy": "Politique de confidentialité",
   "footer_delete": "Supprimer le compte",
   "footer_rights": "Vida Diária",
   "module_labels": {
@@ -115,7 +115,7 @@
       "p2": "Enregistrez la personne — vous ou un membre de votre famille — et choisissez l'écran le plus important pour le moment. Si vous prenez des médicaments, commencez par là : une fois les horaires enregistrés, les rappels arrivent tout seuls. Sinon, noter votre poids du jour est déjà un bon premier pas. Les autres écrans peuvent attendre."
     },
     "financas": {
-      "p1": "Côté dépenses, le module Dépenses/Conso vous montre vers quel segment (supermarché, logement, mobilité, éducation, loisirs...) part votre argent. Chaque dépense est saisie avec sa date, son montant, son segment et son moyen de paiement, et le rapport organise le tout par mois, avec le total de l'année et la moyenne mensuelle, ainsi que les totaux par moyen de paiement. Dans « Contrôle de Consommation », vous suivez les relevés d'eau, d'électricité et de gaz et voyez, sur un graphique, si la consommation augmente ou diminue d'un mois à l'autre. La liste des dépenses, les dépenses par segment et la consommation par période peuvent être générées en PDF.",
+      "p1": "Côté dépenses, le module Dépenses/Conso vous montre vers quel segment (supermarché, logement, mobilité, éducation, loisirs...) part votre argent. Chaque dépense est saisie avec sa date, son montant, son segment et son moyen de paiement, et le rapport organise le tout par mois, avec le total de l'année et la moyenne mensuelle, ainsi que les totaux par moyen de paiement. Dans « Contrôle de consommation », vous suivez les relevés d'eau, d'électricité et de gaz et voyez, sur un graphique, si la consommation augmente ou diminue d'un mois à l'autre. La liste des dépenses, les dépenses par segment et la consommation par période peuvent être générées en PDF.",
       "p2": "La première fois, choisissez la devise dans laquelle vous saisirez les montants. Ensuite, saisissez les dépenses du jour — un café, les courses, le carburant. Si vous le souhaitez, vous pouvez aussi saisir des dépenses passées. Après quelques jours seulement, le rapport montre déjà où va votre argent."
     },
     "listaCompras": {
@@ -147,7 +147,7 @@
     "saude": {
       "dailyLog": {
         "p1": "Ici, vous enregistrez votre poids du jour et les activités physiques que vous avez faites, et vous suivez l'évolution sur des graphiques : les 30 derniers jours, la variation depuis le début de l'objectif et l'historique de prise ou de perte de poids d'un jour à l'autre. Si vous fixez un objectif — poids de départ, poids visé et, si vous le souhaitez, une date de fin —, l'application montre le chemin parcouru et le nombre de jours restants. Tout peut être généré en PDF, y compris l'image des graphiques, à montrer au médecin ou au nutritionniste.",
-        "p2": "Enregistrez votre poids du jour, de préférence toujours à la même heure, et notez les activités de la journée. Créez ensuite votre objectif dans « Créer/Consulter l'objectif ». Après quelques jours d'enregistrements, les graphiques montrent déjà la tendance."
+        "p2": "Enregistrez votre poids du jour, de préférence toujours à la même heure, et notez les activités de la journée. Créez ensuite votre objectif dans « Créer/consulter l'objectif ». Après quelques jours d'enregistrements, les graphiques montrent déjà la tendance."
       },
       "exams": {
         "p1": "Conserve les résultats de vos analyses de laboratoire, classés par date, laboratoire et échantillon prélevé. Chaque analyse peut avoir un résultat numérique, avec l'unité et la valeur de référence, ou qualitatif, comme Positif ou Négatif. L'application construit l'historique de chaque analyse et permet de comparer des résultats de dates différentes dans des rapports PDF : l'historique d'une analyse, le comparatif entre analyses et les résultats d'une période.",
@@ -159,7 +159,7 @@
       },
       "hydration": {
         "p1": "Vous aide à boire la quantité d'eau dont vous avez besoin tout au long de la journée. Vous fixez un objectif quotidien en litres et choisissez comment recevoir vos rappels : à intervalles réguliers, à des heures précises ou sans horaire défini. Chaque enregistrement s'ajoute à l'objectif du jour, et un graphique montre, jour après jour, quel pourcentage de l'objectif vous avez atteint. L'historique et la consommation totale par jour peuvent être générés en PDF.",
-        "p2": "Créez votre objectif dans « Créer/Consulter l'objectif », avec la quantité quotidienne et le type de rappel que vous préférez. Ensuite, il suffit d'enregistrer l'eau chaque fois que vous buvez — l'application fait le total et montre ce qu'il reste."
+        "p2": "Créez votre objectif dans « Créer/consulter l'objectif », avec la quantité quotidienne et le type de rappel que vous préférez. Ensuite, il suffit d'enregistrer l'eau chaque fois que vous buvez — l'application fait le total et montre ce qu'il reste."
       },
       "bloodPressure": {
         "p1": "Enregistre vos mesures de tension artérielle avec la date et l'heure, et conserve l'historique complet, pour que vous et votre médecin puissiez suivre l'évolution. Le rapport PDF reprend toutes les mesures de la période choisie, avec une légende qui aide à interpréter les valeurs.",
