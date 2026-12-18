@@ -135,7 +135,7 @@
       "p2": "Da próxima vez que alguém recomendar alguma coisa, ou que você vir a divulgação de algo em algum lugar, abra o módulo e toque em ‘Adicionar Indicação’ — leva poucos segundos. Se quiser, comece agora pelas duas ou três indicações de que ainda se lembra."
     },
     "notasEscolares": {
-      "p1": "Dados Escolares acompanha a vida escolar de cada aluno: o ano letivo em curso, as disciplinas e as notas de cada período, com a média calculada automaticamente. Também traz a agenda de provas, o calendário semanal das aulas e o histórico escolar dos anos anteriores, que fica guardado mesmo depois de o ano acabar. Tudo pode virar relatório em PDF.",
+      "p1": "Dados Escolares acompanha a vida escolar de cada aluno: o ano letivo em curso, as disciplinas e as notas de cada período, com a soma dos pontos calculada automaticamente. Também traz a agenda de provas, o calendário semanal das aulas e o histórico escolar dos anos anteriores, que fica guardado mesmo depois de o ano acabar. Tudo pode virar relatório em PDF.",
       "p2": "Cadastre o aluno e, em seguida, o ano letivo, marcando-o como ‘Cursando’. Depois, inclua as disciplinas e, conforme as notas saírem, lance-as em cada período. A agenda de provas e o calendário semanal podem ser preenchidos quando for mais conveniente."
     },
     "veiculoPessoal": {

@@ -135,7 +135,7 @@
       "p2": "La próxima vez que alguien te recomiende algo, o que veas un anuncio de algo en algún lugar, abre el módulo y toca ‘Agregar Indicación’ — tarda pocos segundos. Si quieres, empieza ahora por las dos o tres recomendaciones que todavía recuerdas."
     },
     "notasEscolares": {
-      "p1": "Datos Escolares acompaña la vida escolar de cada alumno: el año lectivo en curso, las asignaturas y las notas de cada período, con la media calculada automáticamente. También incluye la agenda de pruebas, el calendario semanal de clases y el historial escolar de los años anteriores, que queda guardado incluso después de que termine el año. Todo se puede convertir en un informe en PDF.",
+      "p1": "Datos Escolares acompaña la vida escolar de cada alumno: el año lectivo en curso, las asignaturas y las notas de cada período, con la suma de los puntos calculada automáticamente. También incluye la agenda de pruebas, el calendario semanal de clases y el historial escolar de los años anteriores, que queda guardado incluso después de que termine el año. Todo se puede convertir en un informe en PDF.",
       "p2": "Registra al alumno y, a continuación, el año lectivo, marcándolo como ‘Cursando’. Después, añade las asignaturas y, a medida que salgan las notas, regístralas en cada período. La agenda de pruebas y el calendario semanal se pueden completar cuando te resulte más cómodo."
     },
     "veiculoPessoal": {

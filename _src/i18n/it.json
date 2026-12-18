@@ -135,7 +135,7 @@
       "p2": "La prossima volta che qualcuno ti consiglia qualcosa, o che vedi la pubblicità di qualcosa da qualche parte, apri il modulo e tocca ‘Aggiungi Suggerimento’ — bastano pochi secondi. Se vuoi, comincia subito dai due o tre consigli che ricordi ancora."
     },
     "notasEscolares": {
-      "p1": "Il modulo Dati Scolastici segue il percorso scolastico di ogni studente: l'anno scolastico in corso, le materie e i voti di ogni periodo, con la media calcolata automaticamente. Include anche l'agenda delle verifiche, il calendario settimanale delle lezioni e la carriera scolastica degli anni precedenti, che resta salvata anche dopo la fine dell'anno. Tutto può diventare un report in PDF.",
+      "p1": "Il modulo Dati Scolastici segue il percorso scolastico di ogni studente: l'anno scolastico in corso, le materie e i voti di ogni periodo, con la somma dei punti calcolata automaticamente. Include anche l'agenda delle verifiche, il calendario settimanale delle lezioni e la carriera scolastica degli anni precedenti, che resta salvata anche dopo la fine dell'anno. Tutto può diventare un report in PDF.",
       "p2": "Registra lo studente e poi l'anno scolastico, indicandolo come ‘In Corso’. Poi aggiungi le materie e, man mano che escono i voti, inseriscili in ogni periodo. L'agenda delle verifiche e il calendario settimanale puoi compilarli quando ti è più comodo."
     },
     "veiculoPessoal": {

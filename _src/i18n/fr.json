@@ -135,7 +135,7 @@
       "p2": "La prochaine fois que quelqu'un vous recommande quelque chose, ou que vous voyez passer une annonce quelque part, ouvrez le module et touchez « Ajouter une recommandation » — cela prend quelques secondes. Si vous voulez, commencez dès maintenant par les deux ou trois recommandations dont vous vous souvenez encore."
     },
     "notasEscolares": {
-      "p1": "Données scolaires suit la scolarité de chaque élève : l'année scolaire en cours, les matières et les notes de chaque période, avec la moyenne calculée automatiquement. Vous y trouvez aussi l'agenda des examens, l'emploi du temps hebdomadaire et l'historique scolaire des années précédentes, qui reste conservé même une fois l'année terminée. Tout peut être exporté en rapport PDF.",
+      "p1": "Données scolaires suit la scolarité de chaque élève : l'année scolaire en cours, les matières et les notes de chaque période, avec le total des points calculé automatiquement. Vous y trouvez aussi l'agenda des examens, l'emploi du temps hebdomadaire et l'historique scolaire des années précédentes, qui reste conservé même une fois l'année terminée. Tout peut être exporté en rapport PDF.",
       "p2": "Enregistrez l'élève, puis l'année scolaire, en la marquant comme « En Cours ». Ajoutez ensuite les matières et, à mesure que les notes tombent, saisissez-les pour chaque période. L'agenda des examens et l'emploi du temps hebdomadaire peuvent être remplis quand cela vous arrange."
     },
     "veiculoPessoal": {
